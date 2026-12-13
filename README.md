@@ -9,12 +9,12 @@ O gráfico abre em uma janela separada e fica salvo como uma imagem chamada "gra
 ```
 Seus gastos totais em cada categoria do mais caro ao mais barato
 
-Moradia: R$ 3578.3
+Moradia: R$ 3578.30
 Alimentação: R$ 1403.35
-Educação: R$ 859.9
-Transporte: R$ 552.1
-Saúde: R$ 468.6
-Lazer: R$ 305.6
+Educação: R$ 859.90
+Transporte: R$ 552.10
+Saúde: R$ 468.60
+Lazer: R$ 305.60
 
 O mês que você mais gastou foi Setembro, no total R$ 3244.70
 ```
