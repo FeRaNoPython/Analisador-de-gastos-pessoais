@@ -2,7 +2,7 @@ import analise_tabela
 
 print("\nSeus gastos totais em cada categoria do mais caro ao mais barato\n")
 for categoria, total in analise_tabela.grupos_categorias_totais_decrescente.items():
-    print(f"{categoria}: R$ {total}")
+    print(f"{categoria}: R$ {total:.2f}")
 
 meses = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"]
 
